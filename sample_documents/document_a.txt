@@ -1,0 +1,17 @@
+Data Structures and Algorithms
+
+Data structures are a fundamental part of computer science. A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently. Common examples include arrays, linked lists, stacks, queues, trees, graphs, hash tables, and heaps.
+
+An array stores elements in contiguous memory locations. Accessing an element by index takes constant time, but inserting or deleting an element in the middle may require shifting other elements. A linked list stores elements as nodes, where each node points to the next node. Insertion is cheaper in a linked list, but random access is slower.
+
+A stack follows the last in first out principle. It supports push and pop operations and is used in expression evaluation, recursion management, and browser history. A queue follows the first in first out principle. It is used in scheduling tasks, printing jobs, and breadth first search.
+
+Trees are hierarchical structures. A binary tree has at most two children per node. A binary search tree keeps smaller values on the left and larger values on the right, which allows efficient searching when the tree is balanced. Graphs contain vertices and edges and are used to model networks such as social connections and road maps.
+
+Hashing maps keys to array positions using a hash function. A good hash function distributes keys uniformly and reduces collisions. Collision handling techniques include chaining and open addressing. Hash tables provide average constant time lookup, insertion, and deletion.
+
+Sorting algorithms arrange data in a particular order. Bubble sort repeatedly swaps adjacent elements and is easy to understand but slow for large inputs. Merge sort divides the input into halves, sorts each half, and merges them. Quick sort chooses a pivot and partitions the data around it. Merge sort and quick sort usually perform much better than bubble sort.
+
+Searching algorithms locate a target value. Linear search checks every element one by one and takes linear time. Binary search works only on sorted data and repeatedly divides the search range in half. String matching algorithms locate patterns inside text. The Knuth Morris Pratt algorithm builds an LPS array to skip unnecessary comparisons. The Rabin Karp algorithm uses a rolling hash to compare windows of text.
+
+The efficiency of an algorithm is measured using time complexity and space complexity. Big O notation describes how the running time grows with the input size. Choosing the correct data structure can greatly improve the performance of a program. Students should practice implementing these structures from scratch in order to understand how they work internally.

@@ -1,0 +1,17 @@
+Revision Notes on Algorithms
+
+This assignment is about data structures and algorithms. Data structures are a fundamental part of computer science. A data structure is a way of organizing and storing data so that it can be accessed and modified efficiently. Common examples include arrays, linked lists, stacks, trees and hash tables.
+
+An array stores elements in contiguous memory locations. Accessing an element by index takes constant time, but inserting an element in the middle may require shifting other elements. A linked list stores elements as nodes, where each node points to the next node. Insertion is cheaper in a linked list, but random access is slower.
+
+A STACK follows the LAST IN FIRST OUT principle. It supports push and pop operations and is used in expression evaluation, recursion management and browser history. A queue follows the first in first out principle. It is used in scheduling tasks and breadth first search.
+
+Trees are hierarchical structures. A binary tree has at most two children per node. A binary search tree keeps smaller values on the left and larger values on the right, which allows efficient searching when the tree is balanced. Graphs contain vertices and edges and are used to model networks.
+
+Sorting algorithms arrange data in a particular order. Bubble sort repeatedly swaps adjacent elements and is easy to understand but slow for large inputs. Merge sort divides the input into halves, sorts each half, and merges them.
+
+String matching is an important topic. A string matching algorithm locates patterns inside a text. The Rabin-Karp algorithm uses a rolling hash to compare windows of text. The Knuth-Morris-Pratt algorithm builds an LPS array to skip unnecessary comparisons.
+
+I found these topics difficult at first, so I practiced every week. I wrote small programs for stacks, queues and trees. My friend suggested using flashcards to remember the complexity of each algorithm. We also formed a study group and discussed sorting problems before the exam.
+
+The efficiency of an algorithm is measured using time complexity and space complexity. Big O notation describes how the running time grows with the input size. Choosing the correct data structure can greatly improve the performance of a program.
